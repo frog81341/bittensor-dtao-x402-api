@@ -1,0 +1,46 @@
+name: API access / prepaid pack inquiry
+description: Ask about prepaid diagnostic packs (100 calls $20 USDC, 1,000 calls $150 USDC), hosted API access or pay-per-call ($0.25 USDC).
+title: "[inquiry] dTAO diagnostics API access"
+labels: ["inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. This form is public, so **do not paste API keys, wallet keys, seed phrases or IP addresses**.
+        Live x402 payments are **not accepted yet**. We never ask for keys or wallet access. Scope and payment details (USDC on Base) are shared by email only after the scope is confirmed.
+        Prefer private contact? Email **frog3688@proton.me** (Frog Builds).
+  - type: dropdown
+    id: offer
+    attributes:
+      label: What are you interested in?
+      options:
+        - Pay-per-call ($0.25 USDC / call)
+        - Prepaid pack - 100 calls ($20 USDC)
+        - Prepaid pack - 1,000 calls ($150 USDC)
+        - Hosted API access
+        - Self-host / technical question
+        - Not sure yet
+    validations:
+      required: true
+  - type: checkboxes
+    id: endpoints
+    attributes:
+      label: Which diagnostics do you need?
+      options:
+        - label: Root Reborn BetaBasket NAV / haircut / budget usage
+        - label: EmissionGate price gate / flow gate / miner reward ratio
+  - type: input
+    id: volume
+    attributes:
+      label: Expected call volume
+      placeholder: "e.g. ~50 calls/day"
+  - type: textarea
+    id: context
+    attributes:
+      label: Use case (optional)
+      description: e.g. validator dashboard, subnet research, risk checks. No secrets.
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred reply contact (optional)
+      description: GitHub is fine. If you prefer email, give an address you are comfortable making public, or email us directly.
